@@ -1,8 +1,12 @@
 Welcome to the SleepAP wiki!
 
-Score Icon:
+### Color Pallete
+* Record Tab
+  * #363844 - Tab bar
+  * #F6EE8C - Font
 
-Mood: low - high
-
-Energy Level: exhausted - energized
- 
+### Useful tools
+- Convert from color to code: [color converter](http://uicolor.xyz/#/hex-to-ui)
+- Convert from Objective-C to Swift: [code converter](https://objectivec2swift.com/#/converter/code/)
+- Icon library: [icon library](https://icons8.com/)
+- Advanced Swift tutorial: [bob's tutorial](https://learnswiftwithbob.com/course/swift-fundamentals/class-struct-difference.html)
